@@ -40,10 +40,13 @@
 - cloud services
   - Google cloud can be used as a free hosting plan for 6 months good for testing
 - Frontend
-  - [ ] React
-- Backend? => you pick one
-- DB? => you pick one
-- Storage? => you pick one
+  - React, tailwind, tanstack, vite
+- Backend
+  - expressjs
+- DB
+  - mongodb
+- Storage
+  - Redux
 
 
 ## Questions
