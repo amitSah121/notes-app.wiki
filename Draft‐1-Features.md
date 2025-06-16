@@ -1,17 +1,52 @@
-# Features
-- web app and/or/no Mobile app?
+# Draft
+
+## Features
+- apptype 
+  - [X] webapp - mobile first approach
+  - [ ] mobile app
 - Authentication, Authorization, Audit logs
-- Users can upload files (limit to be defined later)
-- User can find their files and preview a small part of the file content (can we do that?)
-- User can download their files
-- User can share their files (more to think about this later, such as public link, previewable, link expiration)
-- Note editor (limit to be defined later)
-- etc.
+- Users can upload files
+  - file types
+    - images - PNG, JPG , webp
+      - [ ] upto 5mb
+      - [ ] upto 10mb
+    - video - mp4, webp
+      - [ ] upto 5mb
+      - [ ] upto 10mb
+      - [ ] upto 15mb
+    - audio - wav, mp3
+      - [ ] upto 5mb
+      - [ ] upto 10mb
+    - document - PDF,
+      - [ ] upto 5mb
+      - [ ] upto 10mb 
+    - misc - binary files
+      - [ ] upto 5mb
+      - [ ] upto 10mb
+- tabs 
+  - home 
+    - that contains all notes
+    - common features of sharing, deleting and organizing
+    - search with filters
+  - profile
+- note editor
+  - edit or read shared notes 
+    - [ ] plain text
+    - [ ] markdown
+  - upload and download files 
+
 
 # Technical perspective
-- Use free cloud services
-- Frontend => => you pick one
+- cloud services
+  - Google cloud can be used as a free hosting plan for 6 months good for testing
+- Frontend
+  - [ ] React
 - Backend? => you pick one
 - DB? => you pick one
 - Storage? => you pick one
+
+
+## Questions
+- User can share their files (more to think about this later, such as public link, previewable, link expiration) 
+
 
